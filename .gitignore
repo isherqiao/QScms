@@ -1,0 +1,56 @@
+# QScms 代码仓库忽略项
+# 运行期生成物与用户数据
+/static_site/
+/upload/
+/backups/
+# 站点配置、授权、日志（每套部署各自的私有数据）
+/control/data/*
+# 唯一例外：功能权限模板，随发行包发布（不含任何站点私有信息）
+!/control/data/permission.php
+# 运行期自动生成的站点产物
+/rss.xml
+/sitemap.xml
+# 个人笔记与助手规则
+/我和豆包的留言板.txt
+/.clinerules
+# 杂项
+*.log
+# 编辑器/备份残留，不入库
+*.bak
+*.bak_*
+# 运行期偏移量残留
+/admin/push_offset.txt
+# 临时目录
+/tv/
+
+# 旧静态主题改名残留（已并入 files/theme）
+files/static_theme1111/
+# 安装锁（安装产物，不入库；缺锁才会跳安装向导）
+/install/install.lock
+# 发行包输出
+/dist/
+
+# ---- 官网自用与第三方 IP / 仿站主题（本地站点保留使用，不进版本库、不公开）----
+/files/theme/Qsis_black/
+/files/theme/Qsis_cms/
+/files/theme/Qsis_conan/
+/files/theme/Qsis_conan_case/
+/files/theme/Qsis_detective/
+/files/theme/Qsis_eva/
+/files/theme/Qsis_gray/
+/files/theme/Qsis_gundam/
+/files/theme/Qsis_labubu/
+/files/theme/Qsis_maruko/
+/files/theme/Qsis_naruto/
+/files/theme/Qsis_phantom/
+/files/theme/Qsis_purple/
+/files/theme/Qsis_rei/
+/files/theme/Qsis_unicorn/
+/files/theme/Qsis_zaku/
+/files/theme/cnblog/
+
+# ---- 官网自用下载页（对接本站 verify 下载中心，非通用功能，不进版本库、不公开）----
+/download.php
+
+# 邮件账号与授权码：本地私有，禁止入库、禁止打包外发
+/admin/mail/smtp_config.php

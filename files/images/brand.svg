@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="QSIS CMS">
+  <title>QSIS CMS</title>
+  <defs>
+    <clipPath id="qsClip"><circle cx="60" cy="60" r="57"/></clipPath>
+  </defs>
+  <circle cx="60" cy="60" r="57" fill="#0da775"/>
+  <circle cx="60" cy="60" r="53.5" fill="none" stroke="#ffffff" stroke-width="2.6"/>
+  <g clip-path="url(#qsClip)">
+    <ellipse cx="43" cy="52" rx="23.5" ry="27" fill="none" stroke="#ffffff" stroke-width="9" transform="rotate(-13 43 52)"/>
+    <line x1="50" y1="79" x2="94" y2="78.5" stroke="#ffffff" stroke-width="8.5" stroke-linecap="round"/>
+    <path d="M 101 40 C 99 31 84 31 80 41 C 76 51 88 54 94 58 C 101 63 99 70 87 70"
+          fill="none" stroke="#ffffff" stroke-width="8.5" stroke-linecap="round"/>
+  </g>
+</svg>
